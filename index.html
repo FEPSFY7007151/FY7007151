@@ -2,37 +2,83 @@
 
 <HTML>
 
-     <head>   
+     <head> 
      <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">  
        <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
        <h2>Student URN: 7007151</h2>
      <hr>
      <h2 style="font-family:retro star;"><b>Conference paper: Can Data reveal what we cannot see?</b></h2>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1">
+         <meta name="description" content="A student conference article exploring how data analysis reveals patterns, relationships and predictions.">
+
      <hr>
 
           <!style for tables>
             <style>
-                 table {
-                   font-family: arial, sans-serif;
-                   border-collapse: collapse;
-                   width: 30%;
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f6fa;
+    color: #263445;
+    line-height: 1.6;
+    margin: 0;
+}
 
-                 }
+header {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
 
-                 td, th {
-                   border: 1px solid #dddddd;
-                   text-align: left;
-                   padding: 8px;
-                 }
+header img {
+    max-width: 100%;
+    height: auto;
+}
 
-                 tr:nth-child(even) {
-                   background-color: #dddddd;
-                 }
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+}
 
+h2 {
+    color: #17365d;
+    border-bottom: 2px solid #b7d5ed;
+    padding-bottom: 6px;
+}
 
+.abstract {
+    background-color: #eaf3fb;
+    padding: 18px;
+    border-left: 5px solid #2874a6;
+    margin: 20px 0;
+}
 
-                 
-            </style>
+.key-points {
+    background-color: #f0f5fa;
+    padding: 18px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+a {
+    color: #1769aa;
+}
+
+a:hover {
+    color: #0b365f;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #17365d;
+    color: white;
+}
+</style>
 
           <style>
      p.ex1 {
@@ -104,6 +150,15 @@ not be immediately obvious. These discoveries can help us better understand real
 large datasets to be organised, analysed and used to make predictions. This article explores how mathematical and data science techniques can reveal patterns within data, 
 how these pattens can be used to predict trends and the limitations that may affect the reliability of these predictions.
        </pre>  
+<div class="key-points">
+    <h2>Key Findings</h2>
+    <ul>
+        <li>Data can reveal hidden patterns and trends.</li>
+        <li>Statistical methods help us understand relationships.</li>
+        <li>Machine learning can help predict future outcomes.</li>
+        <li>Reliable data is essential for accurate conclusions.</li>
+    </ul>
+</div>
 
 <h3 id="#Discovering Patterns in Data">Discovering Patterns in Data</h3>
              One of the main purposes of data science is to identify patterns and trends within large datasets. Pattern recognition involves analysing information to find similarities, 
@@ -118,6 +173,16 @@ how these pattens can be used to predict trends and the limitations that may aff
           important technique is correlation and regression analysis, which can be used to investigate relationships between variables and understand how changes in one variable may be associated 
           with changes in another. These methods demonstrate how mathematics helps researchers move beyond simply collecting data towards understanding what the information may reveal. However, 
           correlation does not necessarily mean that one variable causes change in another.
+
+<h2 id="data-chart">Exploring Data Visually</h2>
+
+<p>
+Visualisations help us understand patterns and relationships
+within datasets more easily.
+</p>
+
+<div id="myChart" style="width:100%; height:400px;">
+</div>
           
 <h3 id="#From patterns to predictions">From patterns to predictions</h3>
           As well as understanding existing patterns, data science can use them to help predict possible future outcomes. Machine learning techniques analyse historical information to identify 
