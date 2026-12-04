@@ -85,6 +85,7 @@ footer {
           margin-left: 250px;
      }
      </style>
+          <script src="https://www.gstatic.com/charts/loader.js"></script>
        </head>     
 
      <meta name="viewpoint" content="width=device-width, initial-scale=1">
@@ -103,28 +104,28 @@ footer {
           <th><h3>Table of Contents</h3></th>
      </tr>
      <tr>
-          <td><a href="#Abstract">Abstract</td>
+          <td><a href="#Abstract">Abstract</a></td>
      </tr>
      <tr>
-          <td><a href="#Introduction">Introduction</td>
+          <td><a href="#Introduction">Introduction</a></td>
      </tr>
      <tr>
-          <td><a href="#Discovering Patterns in Data">Discovering Patterns in Data</td>
+          <td><a href="#Discovering Patterns in Data">Discovering Patterns in Data</a></td>
      </tr>
       <tr>
-          <td><a href="#Understanding Relationships within data">Understanding Relationships within data</td>
+          <td><a href="#Understanding Relationships within data">Understanding Relationships within data</a></td>
      </tr>
      <tr>
-          <td><a href="#From patterns to predictions">From patterns to predictions </td>
+          <td><a href="#From patterns to predictions">From patterns to predictions</a></td>
      </tr>   
      <tr>
-          <td><a href="#Limitations and reliability">Limitations and reliability </td>
+          <td><a href="#Limitations and reliability">Limitations and reliability</a></td>
      </tr>
      <tr>
-          <td><a href="#Conclusion">Conclusion
-     </td>
+          <td><a href="#Conclusion">Conclusion</a></td>
+     </tr> 
      <tr>
-          <td><a href="#References">References</td>
+          <td><a href="#References">References</a></td>
      </tr>
      </table>
      
@@ -134,19 +135,23 @@ footer {
 <h3 id="Abstract">Abstract</h3>
       <p class="ex1">
       <pre>
-           Data is collected in almost every area of modern life, but raw information does not always make its meaning clear. This article explores how mathematical
-           and data-science techniques can reveal patterns and relationships within large datasets and how these findings can be used to make predictions. Examples from 
-           agriculture, clustering research and smart-city applications illustrate the value of pattern recognition, clustering, correlation, regression and machine learning. 
-           The article also considers important limitations, including missing data, bias and overfitting, which can reduce the reliability of results. Overall, data analysis 
-           can turn complex information into useful insight, but its conclusions must be interpreted carefully and evaluated against the quality of the data and methods used.
+ Data is collected in almost every area of modern life, but raw information does not always make its meaning clear. This article explores how mathematical
+ and data-science techniques can reveal patterns and relationships within large datasets and how these findings can be used to make predictions. Examples from 
+ agriculture, clustering research and smart-city applications illustrate the value of pattern recognition, clustering, correlation, regression and machine learning. 
+ The article also considers important limitations, including missing data, bias and overfitting, which can reduce the reliability of results. Overall, data analysis 
+ can turn complex information into useful insight, but its conclusions must be interpreted carefully and evaluated against the quality of the data and methods used.
       </pre>
       </p>   
+
+<div id="article">
+          
 <h3 id="Introduction">Introduction</h3>
        <pre>
-          In today’s world, large amount of data is collected every day through technology, businesses, scientific research and everyday activities. However, raw
+In today’s world, large amount of data is collected every day through technology, businesses, scientific research and everyday activities. However, raw
 data on its own does not always provide meaningful information. By analysing this data, it is possible to identify hidden patterns, relationships and trends that may
 not be immediately obvious. These discoveries can help us better understand real world situations and support more informed decision making. 
-          Mathematics plays an important role in this process through techniques such as statistics, correlation, regression and machine learning. These methods allow 
+
+Mathematics plays an important role in this process through techniques such as statistics, correlation, regression and machine learning. These methods allow 
 large datasets to be organised, analysed and used to make predictions. This article explores how mathematical and data science techniques can reveal patterns within data, 
 how these pattens can be used to predict trends and the limitations that may affect the reliability of these predictions.
        </pre>  
@@ -160,19 +165,21 @@ how these pattens can be used to predict trends and the limitations that may aff
     </ul>
 </div>
 
-<h3 id="#Discovering Patterns in Data">Discovering Patterns in Data</h3>
-             One of the main purposes of data science is to identify patterns and trends within large datasets. Pattern recognition involves analysing information to find similarities, 
-          relationships and changes that may not be immediately visible when looking at raw data. This can be particularly useful when studying information collected over 
-          long periods of time. For example, Bautista-Romero et al. (2025) explored how data science techniques could be used to recognise patterns in agricultural time-series 
-          data to help understand sugarcane sucrose yield. Their research demonstrates how analysing historical data can reveal trends and relationships between different variables. 
-          Therefore, pattern recognition is an important part of data science because it transforms large amounts of raw information into meaningful knowledge.
+<h3 id="Discovering Patterns in Data">Discovering Patterns in Data</h3>
+
+One of the main purposes of data science is to identify patterns and trends within large datasets. Pattern recognition involves analysing information to find similarities, 
+relationships and changes that may not be immediately visible when looking at raw data. This can be particularly useful when studying information collected over long periods 
+of time. For example, <a href="#ref-bautista">Bautista-Romero et al. (2025)</a> explored how data science techniques could be used to recognise patterns in agricultural time-series 
+data to help understand sugarcane sucrose yield. Their research demonstrates how analysing historical data can reveal trends and relationships between different variables. Therefore, 
+pattern recognition is an important part of data science because it transforms large amounts of raw information into meaningful knowledge.
           
-<h3 id="#Understanding Relationships within data">Understanding Relationships within data</h3>
-           Once patterns have been identified, mathematical techniques can help explain relationships between different variables. One example is clustering, which groups similar data points 
-          together based on shared characteristics. Rodriguez et al. (2019) compared different clustering algorithms to investigate how effectively they identify groups within datasets. Another 
-          important technique is correlation and regression analysis, which can be used to investigate relationships between variables and understand how changes in one variable may be associated 
-          with changes in another. These methods demonstrate how mathematics helps researchers move beyond simply collecting data towards understanding what the information may reveal. However, 
-          correlation does not necessarily mean that one variable causes change in another.
+<h3 id="Understanding Relationships within data">Understanding Relationships within data</h3>
+          
+Once patterns have been identified, mathematical techniques can help explain relationships between different variables. One example is clustering, which groups similar data points 
+together based on shared characteristics. <a href="#ref-rodriguez">Rodriguez et al. (2019)</a> compared different clustering algorithms to investigate how effectively they identify 
+groups within datasets. Another important technique is correlation and regression analysis, which can be used to investigate relationships between variables and understand how changes 
+in one variable may be associated with changes in another. These methods demonstrate how mathematics helps researchers move beyond simply collecting data towards understanding what the 
+information may reveal. However, correlation does not necessarily mean that one variable causes change in another.
 
 <h2 id="data-chart">Exploring Data Visually</h2>
 
@@ -184,43 +191,71 @@ within datasets more easily.
 <div id="myChart" style="width:100%; height:400px;">
 </div>
           
-<h3 id="#From patterns to predictions">From patterns to predictions</h3>
-          As well as understanding existing patterns, data science can use them to help predict possible future outcomes. Machine learning techniques analyse historical information to identify 
-          patterns that can be applied to new data. For example, Chahal et al. (2024) developed a predictive analytics approach using smart-city data, demonstrating how large datasets can be processed 
-          and analysed to support predictions. Similarly, machine learning methods can be used in different areas, including scientific research, business and technology. These applications show how 
-          identifying patterns can support decision-making and help people prepare for possible future situations. Nevertheless, predictions are not guaranteed to be accurate, as they depend on the quality 
-          and suitability of the data used.
+<h3 id="From patterns to predictions">From patterns to predictions</h3>
           
-<h3 id="#Limitations and reliability">Limitations and reliability</h3>
-           Although data science offers many benefits, it is important to consider its limitations. The reliability of results can be affected by poor-quality data, missing information and bias within datasets. 
-          Andaur Navarro et al. (2021) carried out a systematic review of machine-learning prediction studies and found that many had a high risk of bias. Their findings also highlighted problems such as 
-          inadequate handling of missing data and overfitting. Overfitting occurs when a model learns the training data too closely and does not perform as well when given new information. This demonstrates that 
-          finding patterns does not automatically mean that predictions will be reliable. Therefore, data analysis methods must be carefully selected, tested and evaluated to ensure that conclusions are meaningful 
-          and trustworthy.
+As well as understanding existing patterns, data science can use them to help predict possible future outcomes. Machine learning techniques analyse historical information to identify 
+patterns that can be applied to new data. For example, <a href="#ref-chahal">Chahal et al. (2024)</a> developed a predictive analytics approach using smart-city data, demonstrating how large 
+datasets can be processed and analysed to support predictions. Similarly, machine learning methods can be used in different areas, including scientific research, business and technology. These 
+applications show how identifying patterns can support decision-making and help people prepare for possible future situations. Nevertheless, predictions are not guaranteed to be accurate, as 
+they depend on the quality and suitability of the data used.
+          
+<h3 id="Limitations and reliability">Limitations and reliability</h3>
+
+Although data science offers many benefits, it is important to consider its limitations. The reliability of results can be affected by poor-quality data, missing information and bias within datasets. 
+<a href="#ref-andaur">Andaur Navarro et al. (2021)</a> carried out a systematic review of machine-learning prediction studies and found that many had a high risk of bias. Their findings also highlighted 
+problems such as inadequate handling of missing data and overfitting. Overfitting occurs when a model learns the training data too closely and does not perform as well when given new information. This 
+demonstrates that finding patterns does not automatically mean that predictions will be reliable. Therefore, data analysis methods must be carefully selected, tested and evaluated to ensure that conclusions 
+are meaningful and trustworthy.
         
 <h3 id="Conclusion">Conclusion</h3>
-          This article has explored how mathematics and data science can be used to discover hidden patterns and relationships within large datasets. The research discussed demonstrates that techniques such as pattern
-          recognition, clustering, correlation, regression and machine learning can help transform raw data into meaningful information and support predictions. These methods have applications across different areas, 
-          including agriculture, business and smart cities. However, the reliability of these findings depends on the quality of the data and the methods used. Issues such as bias and overfitting can affect the accuracy 
-          of predictions and lead to misleading conclusions. Overall, data science has the potential to provide valuable insights into the world, but its results must be interpreted carefully and critically.
+          
+This article has explored how mathematics and data science can be used to discover hidden patterns and relationships within large datasets. The research discussed demonstrates that techniques such as pattern
+recognition, clustering, correlation, regression and machine learning can help transform raw data into meaningful information and support predictions. These methods have applications across different areas, 
+including agriculture, business and smart cities. However, the reliability of these findings depends on the quality of the data and the methods used. Issues such as bias and overfitting can affect the accuracy 
+of predictions and lead to misleading conclusions. Overall, data science has the potential to provide valuable insights into the world, but its results must be interpreted carefully and critically.
 
-<h3 id="References">References</h3>
-          Andaur Navarro, C.L., Damen, J.A.A., Takada, T., Nijman, S.W.J., Dhiman, P., Ma, J., Collins, G.S., Bajpai, R., Riley, R.D., Moons, K.G.M. and Hooft, L. (2021) 'Risk of bias in studies on prediction models 
-          developed using supervised machine learning techniques: systematic review', BMJ, 375, n2281. doi: 10.1136/bmj.n2281.
+ <div class="key-points">
+    <h2>Article Word Count</h2>
+    <p id="wordCount">Calculating...</p>
+</div>         
+        </div>  
+<h4 id="references">References</h3>
 
-          Bautista-Romero, L.V., Sánchez-Murcia, J.D. and Ramírez-Gil, J.G. (2025) 'Data science for pattern recognition in agricultural large time series data: A case study on sugarcane sucrose yield', Heliyon, 11(4), 
-          e42632. doi: 10.1016/j.heliyon.2025.e42632.
+<p id="ref-andaur">
+Andaur Navarro, C.L. et al. (2021) 
+<a href="https://doi.org/10.1136/bmj.n2281" target="_blank">
+Risk of bias in studies on COVID-19
+</a>. BMJ, 375, n2281.
+</p>
 
-          Chahal, A., Gulia, P., Gill, N.S., Yahya, M., Haq, M.A., Aleisa, M., Alenizi, A., Khan, A.A. and Shukla, P.K. (2024) 'Predictive analytics technique based on hybrid sampling to manage unbalanced data in smart 
-          cities', Heliyon, 10(24), e39275. doi: 10.1016/j.heliyon.2024.e39275.
+<p id="ref-bautista">
+Bautista-Romero, L.V. et al. (2025).
+<a href="https://doi.org/10.1016/j.heliyon.2025.e42632" target="_blank">
+Heliyon research article
+</a>. Heliyon, 11(4), e42632.
+</p>
 
-          Grant, A., Ries, R. and Thompson, C. (2016) 'Quantitative approaches in life cycle assessment – Part 2 – Multivariate correlation and regression analysis', The International Journal of Life Cycle Assessment, 
-          21(6), pp. 912–919. doi: 10.1007/s11367-015-0948-x.
+<p id="ref-chahal">
+Chahal, A. et al. (2024).
+<a href="https://doi.org/10.1016/j.heliyon.2024.e39275" target="_blank">
+Heliyon research article
+</a>. Heliyon, 10(24), e39275.
+</p>
 
-          Rodriguez, M.Z., Comin, C.H., Casanova, D., Bruno, O.M., Amancio, D.R., Costa, L.d.F. and Rodrigues, F.A. (2019) 'Clustering algorithms: A comparative approach', PLOS ONE, 14(1), e0210236. doi: 10.1371/journal.pone.0210236.
+<p id="ref-grant">
+Grant, A., Ries, R. and Thompson, C. (2016).
+<a href="https://doi.org/10.1007/s11367-015-0948-x" target="_blank">
+Research article
+</a>. The International Journal of Life Cycle Assessment, 21(6), pp.912–919.
+</p>
 
+<p id="ref-rodriguez">
+Rodriguez, M.Z. et al. (2019).
+<a href="https://doi.org/10.1371/journal.pone.0210236" target="_blank">
+Research article
+</a>. PLOS ONE, 14(1), e0210236.
+</p>
 
-</script>
 
      <video src="Conference project - presentation .pptx" width = "800" height = "450" controls>
 </video> 
@@ -275,39 +310,54 @@ within datasets more easily.
     window.onload = getLastUpdatedTime;
 </script>
 
+     <script>
+function countWords() {
+    const article = document.getElementById("article");
 
- <!-- //////////////////////////////////////////////////////////////////////////////// -->
-  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
-  <!-- //////////////////////////////////////////////////////////////////////////////// -->
-<!-- Placeholder for total word count -->
-<p id="totalWordCount"></p>
-<hr>
-<script>
-  // Function to calculate and display word count for a specified section
-  function displayWordCount(sectionId, outputId) {
-    // Get the text content from the specified section
-    const text = document.getElementById(sectionId).textContent;
-    // Split text into words based on spaces and filter out any empty strings
-    const wordArray = text.trim().split(/\s+/);
-    // Count the words
-    const wordCount = wordArray.length;
-    // Return the word count for summing purposes
-    return wordCount;
-  }
-  // Function to calculate and display total word count from selected sections
-  function displayTotalWordCount() {
-    // Calculate word count for each section and accumulate the total
-    const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
-    // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
-    // Display the total word count
-    document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
-  }
-  // Run the function for specific sections and display total count when the page loads
-  window.onload = displayTotalWordCount;
+    if (!article) return;
+
+    const text = article.innerText;
+    const words = text.trim().split(/\s+/).filter(word => word.length > 0);
+
+    document.getElementById("wordCount").innerText =
+        words.length + " words";
+}
+
+document.addEventListener("DOMContentLoaded", countWords);
 </script>
-     
+          <script>
+google.charts.load('current', {'packages':['corechart']});
+google.charts.setOnLoadCallback(drawChart);
+
+function drawChart() {
+
+    var data = google.visualization.arrayToDataTable([
+        ['Study Hours', 'Practice Score'],
+        [1, 35],
+        [2, 42],
+        [3, 50],
+        [4, 58],
+        [5, 65],
+        [6, 73],
+        [7, 80],
+        [8, 88]
+    ]);
+
+    var options = {
+        title: 'Example Relationship Between Practice Time and Score',
+        hAxis: {title: 'Hours of Practice'},
+        vAxis: {title: 'Practice Score'},
+        legend: 'none',
+        pointSize: 7
+    };
+
+    var chart = new google.visualization.ScatterChart(
+        document.getElementById('myChart')
+    );
+
+    chart.draw(data, options);
+}
+</script>
      </body>    
                
 </html>      
