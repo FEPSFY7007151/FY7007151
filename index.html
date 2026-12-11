@@ -234,6 +234,7 @@ mathematical and data-science techniques uncover hidden information, how these d
 </div>
 
 <h3 id="Discovering-Patterns">Discovering Patterns in Data</h3>
+     <p>
 Pattern recognition involves identifying similarities, differences and trends within information. It is particularly useful when analysing large datasets collected over extended periods, 
 where relationships may not be obvious from individual measurements. For example, agricultural data may contain information about weather, soil conditions and crop production. Looking at 
 these factors separately might reveal little, but analysing them together can help identify connections.
@@ -245,8 +246,10 @@ information can reveal relationships that may be overlooked when examining indiv
 
 Importantly, the researchers also showed that preparing data is essential before meaningful patterns can be identified. Missing information, inconsistent measurements and irrelevant variables 
 can affect the results. Therefore, pattern recognition depends not only on mathematical techniques but also on the quality of the information being analysed.
-          
+     </p>
+     
 <h3 id="Understanding-Relationships">Understanding Relationships within Data</h3>  
+     <p>
 Once patterns have been identified, mathematical techniques can help explain how different pieces of information are connected. One example is clustering, which groups data points according to 
 similarities in their characteristics. For instance, information with similar features can be placed into the same group, making large datasets easier to interpret.
 
@@ -258,7 +261,8 @@ Other techniques, including correlation and regression, investigate relationship
 regression can model relationships and estimate outcomes. For example, researchers might investigate whether changes in temperature are associated with changes in agricultural production. 
 However, a relationship between two variables does not necessarily mean that one causes the other. These methods therefore help researchers interpret patterns rather than automatically explain 
 why they occur.
-
+     </p>
+     
 <h2 id="data-chart">Exploring Data Visually</h2>
 
 <p>
@@ -273,6 +277,7 @@ within datasets more easily.
 </div>
 
 <h3 id="From-Patterns">From Patterns to Predictions</h3>
+     <p>
 Once relationships have been identified, machine learning can use historical data to make predictions about new or future information. This is known as predictive analytics. Instead of simply 
 describing what has happened, predictive models use previously identified patterns to estimate what might happen next.
 
@@ -283,8 +288,10 @@ performance across two clusters. This illustrates how large datasets can be proc
 The research also highlights the importance of preparing data before predictions are made. The authors used a hybrid sampling approach to address imbalanced data, where some outcomes occur much 
 more frequently than others. Without addressing this imbalance, a model may favour the more common outcome and produce misleading results. However, predictions remain estimates rather than guaranteed 
 outcomes, as their accuracy depends on whether the data and methods are suitable for the situation being investigated.
-          
+     </p>
+     
 <h3 id="Limitations">Limitations and Reliability</h3>
+     <p>
 Although data science offers valuable opportunities, its findings are not automatically reliable. Missing information, unrepresentative datasets and bias can influence the patterns identified and the 
 predictions produced. This means that even a technically advanced model can produce misleading results if its data or methodology is flawed.
 
@@ -294,40 +301,32 @@ closely and consequently performs poorly when analysing new information.
 
 This finding is important because it challenges the assumption that advanced technology always produces trustworthy results. Models must be tested, validated and evaluated carefully before their 
 predictions are used to support real-world decisions. Therefore, understanding the limitations of data analysis is just as important as discovering patterns within it.
-        
+     </p>
+     
 <h3 id="Conclusion">Conclusion</h3>
-          
+       <p>   
 Data can reveal information that is not immediately visible, but its value comes from how that information is analysed and interpreted. Pattern recognition helps identify trends, clustering reveals 
 similarities, and statistical and machine-learning methods investigate relationships and support predictions. Research across agriculture, mathematical modelling and smart-city technology demonstrates 
 the practical value of these techniques. Nevertheless, the risk of bias and problems such as overfitting show that predictions must not be accepted without question. Ultimately, data can reveal what 
 we cannot see, but mathematics and careful evaluation are essential to understanding whether what it reveals can be trusted.
+       </p>
+</div>
 
-<!-- //////////////////////////////////////////////////////////////////////////////// -->
-  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
-  <!-- //////////////////////////////////////////////////////////////////////////////// -->
 <div class="key-points">
     <h2>Article Word Count</h2>
     <p id="totalWordCount">Calculating...</p>
 </div>
 
 <script>
-function displayTotalWordCount() {
-    const abstract = document.getElementById("abstractText").innerText;
-    const article = document.getElementById("article").innerText;
+const abstractText = document.getElementById("abstractText").innerText;
+const articleText = document.getElementById("article").innerText;
 
-    const words = (abstract + " " + article)
-        .trim()
-        .split(/\s+/)
-        .filter(word => word.length > 0);
+const fullText = abstractText + " " + articleText;
+const words = fullText.trim().split(/\s+/).filter(word => word.length > 0);
 
-    document.getElementById("totalWordCount").innerText =
-        "Total word count: " + words.length;
-}
-
-document.addEventListener("DOMContentLoaded", displayTotalWordCount);
+document.getElementById("totalWordCount").innerText =
+    "Total word count: " + words.length;
 </script>
-     
-<h3 id="References">References</h3>
 
 <p class="reference" id="ref-andaur">
 Andaur Navarro, C.L., Damen, J.A.A., Takada, T., Nijman, S.W.J., Dhiman, P.,
@@ -373,62 +372,56 @@ PLOS ONE, 14(1), e0210236</a>.
      ENG0018 Computer Laboratory | 2026/27
 </footer>
            
-
-<!-- //////////////////////////////////////////////////////////////////////////////// -->
-  <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
-  <!-- //////////////////////////////////////////////////////////////////////////////// -->
-    <!-- Last commit time display -->
-<div id="last-updated">Loading last update time...</div>
-<!-- Verify Button -->
-<button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
-    Verify Last Modified Time
-</button>
 <script>
-    async function getLastUpdatedTime() {
-        const username = 'FEPSFY7007151';
-        const repo = 'FY7007151';
-       
-        const url = `https://api.github.com/repos/${username}/${repo}/commits`;
-        try {
-            const response = await fetch(url, {
-                method: 'GET',
-                headers: {
-                    'Accept': 'application/vnd.github.v3+json',
-                }
-            });
-            if (!response.ok) {
-                throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
-            }
-            const commits = await response.json();
-            if (commits && commits.length > 0) {
-                const lastCommitDate = new Date(commits[0].commit.committer.date);
-               
-                // Displaying the time on load
-                document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
-            } else {
-                document.getElementById('last-updated').innerText = 'No commits found in the repository.';
-            }
-        } catch (error) {
-            console.error('Error fetching the last updated time:', error);
-            document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
-        }
-    }
-    // Function to verify the last update time by re-fetching it from the API
-    async function verifyLastUpdatedTime() {
-        document.getElementById('last-updated').innerText = 'Verifying...';
+const username = 'FEPSFY7007151';
+const repo = 'FY7007151';
 
-         try {
-              const response = await fetch(url);
-              if (!response.ok) throw new Error();
-              
-        await getLastUpdatedTime();
-        alert("Last modified time has been successfully verified from GitHub API.");
-    }  catch (error) {
-              alert("unable to verify the last modified time.")
-         }
+async function getLastUpdatedTime() {
+    const display = document.getElementById('last-updated');
+    display.innerText = 'Checking GitHub...';
+
+    try {
+        const url = `https://api.github.com/repos/${username}/${repo}/commits?per_page=1`;
+
+        const response = await fetch(url, {
+            headers: { 'Accept': 'application/vnd.github+json' },
+            signal: AbortSignal.timeout(8000)
+        });
+
+        if (!response.ok) {
+            throw new Error('GitHub error: ' + response.status);
+        }
+
+        const commits = await response.json();
+
+        if (commits.length === 0) {
+            throw new Error('No commits found');
+        }
+
+        const date = new Date(commits[0].commit.committer.date);
+
+        display.innerText = 'Last Modified Time: ' + date.toLocaleString();
+
+        return true;
+
+    } catch (error) {
+        display.innerText = 'Last modified time unavailable.';
+        console.error(error);
+        return false;
     }
-    // Initial load to display the time on page load
-    document.addEventListener("DOMContentLoaded", getLastUpdatedTime);
+}
+
+async function verifyLastUpdatedTime() {
+    const success = await getLastUpdatedTime();
+
+    if (success) {
+        alert('Last modified time successfully verified!');
+    } else {
+        alert('Verification failed. Check the GitHub repository details.');
+    }
+}
+
+getLastUpdatedTime();
 </script>
      </body>    
                
