@@ -165,7 +165,8 @@ footer {
     font-size: 13px;
 }
 </style>
-
+     </head>
+          
 <body>
      <header> <img src="WebBanner2026.png" 
                    alt="Banner" 
@@ -336,6 +337,7 @@ machine learning techniques: systematic review',
 <a href="https://doi.org/10.1136/bmj.n2281" target="_blank">
 BMJ, 375, n2281</a>.
 </p>
+</div>
 
 <p class="reference" id="ref-bautista">
 Bautista-Romero, L.V., Sánchez-Murcia, J.D. and Ramírez-Gil, J.G. (2025)
@@ -386,7 +388,7 @@ PLOS ONE, 14(1), e0210236</a>.
         const username = 'FEPSFY7007151';
         const repo = 'FY7007151';
        
-        const url = `https://api.github.com/repos/${FEPSFY7007151}/${FY7007151}/commits`;
+        const url = `https://api.github.com/repos/${username}/${repo}/commits`;
         try {
             const response = await fetch(url, {
                 method: 'GET',
@@ -414,12 +416,20 @@ PLOS ONE, 14(1), e0210236</a>.
     // Function to verify the last update time by re-fetching it from the API
     async function verifyLastUpdatedTime() {
         document.getElementById('last-updated').innerText = 'Verifying...';
+
+         try {
+              const response = await fetch(url);
+              if (!response.ok) throw new Error();
+              
         await getLastUpdatedTime();
         alert("Last modified time has been successfully verified from GitHub API.");
+    }  catch (error) {
+              alert("unable to verify the last modified time.")
+         }
     }
     // Initial load to display the time on page load
     document.addEventListener("DOMContentLoaded", getLastUpdatedTime);
-
+</script>
      </body>    
                
 </html>      
