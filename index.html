@@ -371,10 +371,7 @@ PLOS ONE, 14(1), e0210236</a>.
 
 <video src="Conference project presentation.mp4" width="800" height="450" controls>
 </video>
-
-<div class="key-points">
-     <h2>Page Information</h2>
-</div>
+     
 </main>
     
 <footer>
@@ -396,7 +393,7 @@ PLOS ONE, 14(1), e0210236</a>.
         const username = 'FEPSFY7007151';
         const repo = 'FY7007151';
        
-        const url = `https://api.github.com/repos/${username}/${repo}/commits`;
+        const url = `https://api.github.com/repos/${FEPSFY7007151}/${FY7007151}/commits`;
         try {
             const response = await fetch(url, {
                 method: 'GET',
@@ -435,52 +432,6 @@ PLOS ONE, 14(1), e0210236</a>.
 google.charts.load('current', {'packages':['corechart']});
 google.charts.setOnLoadCallback(drawChart);
 
-function drawChart() {
-
-    var data = google.visualization.arrayToDataTable([
-        ['Study Hours', 'Practice Score'],
-        [1, 35],
-        [2, 42],
-        [3, 50],
-        [4, 58],
-        [5, 65],
-        [6, 73],
-        [7, 80],
-        [8, 88]
-    ]);
-
-    var options = {
-    title: 'Example Relationship Between Practice Time and Score',
-
-    titleTextStyle: {
-        color: '#173653',
-        fontSize: 18
-    },
-
-    hAxis: {
-        title: 'Hours of Practice',
-        textStyle: {color: '#34465a'},
-        titleTextStyle: {color: '#245b87'}
-    },
-
-    vAxis: {
-        title: 'Practice Score',
-        textStyle: {color: '#34465a'},
-        titleTextStyle: {color: '#245b87'}
-    },
-
-    legend: 'none',
-    pointSize: 7,
-    colors: ['#3979a9'],
-    backgroundColor: 'transparent'
-};
-
-    var chart = new google.visualization.ScatterChart(
-        document.getElementById('myChart')
-    );
-
-    chart.draw(data, options);
-}
                
     main {
         margin: 10px;
